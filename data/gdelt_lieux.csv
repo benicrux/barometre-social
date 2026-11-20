@@ -1,12 +1,4 @@
 date,lieu,lat,lon,n
-2026-09-07,"Cherbourg, Basse-Normandie, France",49.64,-1.6155,1
-2026-09-07,"Paris, France (general), France",48.8667,2.33333,7
-2026-09-08,"Paris Orly, Îe-de-France, France",48.7268,2.36821,1
-2026-09-08,"Paris, France (general), France",48.8667,2.33333,11
-2026-09-08,"Pompidou, Languedoc-Roussillon, France",44.195,3.65476,1
-2026-09-09,"Paris, France (general), France",48.8667,2.33333,6
-2026-09-09,"Roure, Provence-Alpes-Côd'Azur, France",44.0833,7.08333,2
-2026-09-10,"Paris, France (general), France",48.8667,2.33333,4
 2026-09-11,"Cagnes-Sur-Mer, Provence-Alpes-Côd'Azur, France",43.6646,7.15339,1
 2026-09-11,"Carpentras, Provence-Alpes-Côd'Azur, France",44.0544,5.04772,1
 2026-09-11,"Garonne, France (general), France",45.0333,-0.6,1
@@ -370,3 +362,9 @@ date,lieu,lat,lon,n
 2026-11-14,"Rouen, Haute-Normandie, France",49.4333,1.08333,1
 2026-11-15,"Auchel, Nord-Pas-de-Calais, France",50.5035,2.47346,1
 2026-11-15,"Paris, France (general), France",48.8667,2.33333,23
+2026-11-16,"Paris, France (general), France",48.8667,2.33333,13
+2026-11-17,"Paris, France (general), France",48.8667,2.33333,12
+2026-11-17,"Trappes, France (general), France",48.7741,2.01781,1
+2026-11-18,"Paris, France (general), France",48.8667,2.33333,12
+2026-11-18,"Tournefeuille, Midi-Pyrées, France",43.5839,1.34685,3
+2026-11-19,"Paris, France (general), France",48.8667,2.33333,18
