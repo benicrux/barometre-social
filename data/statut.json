@@ -2,7 +2,7 @@
  {
   "source": "Wikipédia",
   "ok": true,
-  "message": "27 pages suivies ; classements quotidiens : 5 nouveaux jours ; journal automatique : 2 repères ; sujets émergents : 60 pages en forte hausse examinées, 1 retenues"
+  "message": "27 pages suivies ; classements quotidiens : 3 nouveaux jours ; journal automatique : 2 repères ; sujets émergents : 60 pages en forte hausse examinées, 4 retenues"
  },
  {
   "source": "INSEE (enquête ménages)",
@@ -12,12 +12,12 @@
  {
   "source": "GDELT événements",
   "ok": true,
-  "message": "4 jours traités ; historique du 2026-03-26 au 2026-11-19"
+  "message": "3 jours traités ; historique du 2026-03-26 au 2026-11-22"
  },
  {
   "source": "Prix des carburants",
   "ok": true,
-  "message": "gazole 2.141 € ; e10 1.971 €"
+  "message": "gazole 2.128 € ; e10 1.961 €"
  },
  {
   "source": "Territoires (chômage, pauvreté)",

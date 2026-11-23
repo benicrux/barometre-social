@@ -1,11 +1,4 @@
 date,lieu,lat,lon,n
-2026-09-11,"Cagnes-Sur-Mer, Provence-Alpes-Côd'Azur, France",43.6646,7.15339,1
-2026-09-11,"Carpentras, Provence-Alpes-Côd'Azur, France",44.0544,5.04772,1
-2026-09-11,"Garonne, France (general), France",45.0333,-0.6,1
-2026-09-11,"Paris, France (general), France",48.8667,2.33333,4
-2026-09-12,"Istres, Provence-Alpes-Côd'Azur, France",43.5091,4.98797,1
-2026-09-12,"Paris, France (general), France",48.8667,2.33333,2
-2026-09-13,"Paris, France (general), France",48.8667,2.33333,3
 2026-09-14,"Carpentras, Provence-Alpes-Côd'Azur, France",44.0544,5.04772,1
 2026-09-14,"Paris, France (general), France",48.8667,2.33333,1
 2026-09-15,"Paris, France (general), France",48.8667,2.33333,4
@@ -368,3 +361,6 @@ date,lieu,lat,lon,n
 2026-11-18,"Paris, France (general), France",48.8667,2.33333,12
 2026-11-18,"Tournefeuille, Midi-Pyrées, France",43.5839,1.34685,3
 2026-11-19,"Paris, France (general), France",48.8667,2.33333,18
+2026-11-20,"Paris, France (general), France",48.8667,2.33333,7
+2026-11-21,"Paris, France (general), France",48.8667,2.33333,20
+2026-11-22,"Paris, France (general), France",48.8667,2.33333,18
